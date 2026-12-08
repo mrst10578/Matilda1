@@ -1,0 +1,20 @@
+{
+  "name": "matilda-transcription-observatory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "build:standalone": "vite build --mode standalone",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node --test tests/browser.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": { "three": "0.182.0" },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "vite": "6.4.1",
+    "vite-plugin-singlefile": "2.3.0"
+  }
+}

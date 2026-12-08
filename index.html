@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071518" />
+    <meta name="description" content="رصدخانهٔ تعاملی رونویسی؛ مشاهده و کاوش آغاز، طویل‌شدن و پایان رونویسی در یک مدل سه‌بعدی آموزشی." />
+    <title>رونویسی · رصدخانهٔ ماتیلدا</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#transport">رفتن به کنترل‌های شبیه‌سازی</a>
+    <header class="masthead">
+      <a class="identity" href="#main" aria-label="رصدخانهٔ ماتیلدا">
+        <span class="identity-mark" aria-hidden="true">م</span>
+        <span><strong>ماتیلدا</strong><small>رصدخانهٔ زیست‌شناسی</small></span>
+      </a>
+      <div class="collection"><span>زیست‌شناسی ۳</span><i aria-hidden="true"></i><span>بیان اطلاعات وراثتی</span></div>
+      <div class="header-actions">
+        <button id="projection" class="quiet-button" aria-pressed="false">نمای کلاس</button>
+        <button id="help-open" class="icon-button" aria-label="راهنمای استفاده" aria-haspopup="dialog">؟</button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="introduction" aria-labelledby="page-title">
+        <div><p class="eyebrow">کاوش مولکولی <span dir="ltr">/ 01</span></p><h1 id="page-title">رونویسی<span class="title-dot">.</span></h1></div>
+        <p class="intro-copy">از بخشی از یک رشتهٔ <strong>دنا</strong>،<br />رشته‌ای از <strong>رنا</strong> ساخته می‌شود.</p>
+        <div class="session-tag"><span class="status-light" aria-hidden="true"></span><span id="render-status">آماده‌سازی رصدخانه</span><small>مدل مولکولیِ شماتیک</small></div>
+      </section>
+      <div class="observatory">
+        <section class="simulation" aria-label="رصدخانهٔ سه‌بعدی رونویسی">
+          <div class="scene-shell">
+            <div class="scene-topline"><span class="scene-index" dir="ltr">MATILDA / TRANSCRIPTION</span><button id="focus" class="quiet-button" aria-pressed="false">تمرکز بر مولکول</button></div>
+            <div id="scene" aria-label="مدل تعاملی مولکولی؛ برای چرخاندن بکشید و برای بزرگ‌نمایی پیمایش کنید"></div>
+            <div class="stage-caption" aria-live="polite" aria-atomic="true"><span id="stage-number">۰۱</span><div><h2 id="stage-title">آغاز</h2><p id="stage-description">راه‌انداز، محل شروع رونویسی را مشخص می‌کند.</p></div></div>
+            <div class="scene-bottomline"><span>هندسه و مقیاس‌ها شماتیک‌اند</span><span class="orbit-hint">کشیدن: چرخش · پیمایش: بزرگ‌نمایی</span></div>
+          </div>
+          <div class="instrument-bar">
+            <div class="view-group" role="group" aria-label="زاویهٔ مشاهده">
+              <button data-view="overview" aria-pressed="true">نمای کلی</button>
+              <button data-view="active" aria-pressed="false">محل رونویسی</button>
+              <button data-view="sequence" aria-pressed="false">توالی</button>
+            </div>
+            <div class="legend" aria-label="راهنمای اجزای مولکولی"><span><i class="dna-dot"></i>دنا</span><span><i class="enzyme-dot"></i>رنابسپاراز</span><span><i class="rna-dot"></i>رنا</span></div>
+          </div>
+          <section id="transport" class="transport" aria-label="کنترل زمان رونویسی" tabindex="-1">
+            <div class="transport-row"><button id="play" class="play-button" disabled><span id="play-icon" aria-hidden="true">▶</span><span id="play-label">آغاز مشاهده</span></button><button id="reset" class="icon-button" aria-label="بازگشت به آغاز" disabled>↺</button><div class="timeline-label"><label for="progress">مسیر رونویسی</label><output id="progress-value" for="progress" aria-live="off">۰٪</output></div></div>
+            <div class="timeline-track"><input id="progress" type="range" min="0" max="1000" value="0" step="1" aria-label="پیشرفت رونویسی" aria-describedby="timeline-help" aria-valuetext="آغاز، صفر درصد" disabled /><div class="timeline-boundaries" aria-hidden="true"><i></i><i></i></div></div>
+            <p id="timeline-help" class="timeline-help">برای مشاهدهٔ هر لحظه، نشانگر مسیر را جابه‌جا کنید.</p>
+            <nav class="chapters" aria-label="مراحل رونویسی"><button data-progress="0" aria-current="step"><span>۰۱</span> آغاز<small>اتصال و بازشدن</small></button><button data-progress="0.2"><span>۰۲</span> طویل‌شدن<small>افزودن نوکلئوتیدها</small></button><button data-progress="0.85"><span>۰۳</span> پایان<small>جدایی و پیوستن دوباره</small></button></nav>
+          </section>
+        </section>
+        <aside class="learning-panel" aria-label="مسیر کاوش و یادگیری"><div class="learning-heading"><p class="eyebrow">دفتر مشاهده</p><span>ببین · پیش‌بینی کن · توضیح بده</span></div><div id="learning"><p class="module-placeholder">مسیر کاوش در حال آماده‌سازی است.</p></div></aside>
+      </div>
+      <footer class="page-footer"><span>یک مدل برای فهمیدن، نه تصویری در مقیاس واقعی.</span><span>ماتیلدا <span aria-hidden="true">/</span> زیست‌شناسی دوازدهم</span></footer>
+    </main>
+    <dialog id="help" aria-labelledby="help-title"><div class="dialog-header"><p class="eyebrow">راهنمای رصدخانه</p><button id="help-close" class="icon-button" aria-label="بستن راهنما">×</button></div><h2 id="help-title">مولکول را از نزدیک ببینید.</h2><dl><dt>چرخش و بزرگ‌نمایی</dt><dd>روی مدل بکشید؛ با پیمایش یا دو انگشت فاصله را تغییر دهید. دکمه‌های زاویهٔ مشاهده، نماهای هدایت‌شده را در دسترس می‌گذارند.</dd><dt>زمان در دست شماست</dt><dd>پخش را آغاز کنید یا نشانگر مسیر را جابه‌جا کنید. با انتخاب هر مرحله، مستقیم به آن بخش بروید.</dd><dt>صفحه‌کلید</dt><dd>با Tab میان کنترل‌ها حرکت کنید. روی نوار مسیر از کلیدهای جهت استفاده کنید. کلید فاصله، بیرون از ورودی‌ها، پخش را متوقف یا ادامه می‌دهد. Escape نمای تمرکز را می‌بندد.</dd><dt>نمای کلاس</dt><dd>متن و کنترل‌ها برای نمایش جمعی بزرگ‌تر می‌شوند. «تمرکز بر مولکول» دفتر مشاهده را موقتاً کنار می‌گذارد.</dd></dl><p class="help-note">این مدل تنها فرایند رونویسی را در محدودهٔ متن آموزشی نشان می‌دهد. شکل، فاصله و اندازهٔ اجزا شماتیک است.</p></dialog>
+    <noscript><p class="noscript">برای اجرای مدل سه‌بعدی، جاوااسکریپت مرورگر را فعال کنید. در رونویسی، رنابسپاراز با استفاده از بخشی از یک رشتهٔ دنا، رنا می‌سازد.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
